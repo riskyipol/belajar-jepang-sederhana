@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KanaQuest - Belajar Hiragana & Katakana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="logo">🇯🇵 Kana<span>Quest</span></div>
+        <nav class="nav-menu">
+            <button class="nav-btn active" onclick="bukaHalaman('panduan', this)">📖 Panduan</button>
+            <!-- Navigasi Kuis Dipisah -->
+            <button class="nav-btn" onclick="pilihKuis('hiragana', this)">✍️ Kuis Hiragana</button>
+            <button class="nav-btn" onclick="pilihKuis('katakana', this)">✍️ Kuis Katakana</button>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- HALAMAN PANDUAN -->
+        <section id="halaman-panduan" class="page active">
+            <div class="section-header">
+                <h2>Tabel Referensi</h2>
+                <div class="pill-switcher">
+                    <button id="btn-hira" class="pill active" onclick="gantiTabel('hiragana')">Hiragana</button>
+                    <button id="btn-kata" class="pill" onclick="gantiTabel('katakana')">Katakana</button>
+                </div>
+            </div>
+            <div id="tabel-container" class="kana-grid"></div>
+        </section>
+
+        <!-- HALAMAN KUIS -->
+        <section id="halaman-kuis" class="page hidden">
+            <div class="quiz-card">
+                <div id="quiz-title">Mode Kuis</div>
+                <div id="huruf-target">-</div>
+                <div id="opsi-jawaban" class="opsi-grid"></div>
+                <div id="pesan-feedback"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
